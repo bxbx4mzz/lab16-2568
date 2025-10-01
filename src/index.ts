@@ -15,7 +15,7 @@ import enrollmentsRouter from "./routes/enrollmentsRoutes.js";
 const app = express();
 const port = process.env.PORT || 3000;
 
-// body parser middleware
+//  body parser middleware
 app.use(express.json());
 
 // logger middleware
